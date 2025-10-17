@@ -9,13 +9,13 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: isDarkMode ? "#4A90E2" : "#007AFF",
-        tabBarInactiveTintColor: isDarkMode ? "#888" : "#8e8e93",
+        tabBarActiveTintColor: isDarkMode ? "#5bc0be" : "#FF8A3D",
+        tabBarInactiveTintColor: isDarkMode ? "#7a8aa0" : "#caa086",
         tabBarStyle: {
-          backgroundColor: isDarkMode ? "#1e1e1e" : "#fff",
+          backgroundColor: isDarkMode ? "#1c2541" : "#FFF7F0",
         },
-        headerStyle: { backgroundColor: isDarkMode ? "#1e1e1e" : "#fff" },
-        headerTintColor: isDarkMode ? "#fff" : "#000",
+        headerStyle: { backgroundColor: isDarkMode ? "#1c2541" : "#FFF7F0" },
+        headerTintColor: isDarkMode ? "#e6f0ff" : "#2d150a",
         headerTitleStyle: { fontWeight: "bold" },
       }}
     >

@@ -37,7 +37,7 @@ export default function WeatherScreen() {
   const colorScheme = useColorScheme();
   const isDarkMode = colorScheme === "dark";
   const theme = isDarkMode ? styles.darkTheme : styles.lightTheme;
-  const gradientColors = isDarkMode ? ["#003973", "#232526"] : ["#4A90E2", "#007AFF"];
+  const gradientColors = isDarkMode ? ["#0b132b", "#1c2541"] : ["#FFE0C2", "#FFB783"];
 
   useEffect(() => {
     // Si se recibe una ciudad como parámetro, buscarla. Si no, usar la ubicación.
@@ -207,7 +207,7 @@ export default function WeatherScreen() {
   if (loading) {
     return (
       <View style={styles.centerContainer}>
-        <ActivityIndicator size="large" color="#007AFF" />
+        <ActivityIndicator size="large" color={isDarkMode ? "#5bc0be" : "#FF8A3D"} />
         <Text style={[{ marginTop: 10 }, theme.text]}>Obteniendo datos del clima...</Text>
       </View>
     );
@@ -216,8 +216,8 @@ export default function WeatherScreen() {
   if (error) {
     return (
       <View style={styles.centerContainer}>
-        <Ionicons name="alert-circle-outline" size={60} color="orange" />
-        <Text style={[styles.errorText, { color: 'orange' }]}>{error}</Text>
+        <Ionicons name="alert-circle-outline" size={60} color={isDarkMode ? "#e6f0ff" : "#FF8A3D"} />
+        <Text style={[styles.errorText, { color: isDarkMode ? '#e6f0ff' : '#FF8A3D' }]}>{error}</Text>
       </View>
     );
   }
@@ -325,20 +325,20 @@ export default function WeatherScreen() {
 const styles = StyleSheet.create({
   // THEMES
   lightTheme: {
-    text: { color: '#000' },
-    input: { backgroundColor: '#fff', color: '#000' },
-    placeholder: { color: '#8e8e93' },
-    icon: { color: '#000' },
-    detailBox: { backgroundColor: 'rgba(0, 0, 0, 0.1)' },
-    refreshControl: { color: '#000' },
+    text: { color: '#2d150a' },
+    input: { backgroundColor: '#FFF7F0', color: '#2d150a' },
+    placeholder: { color: '#caa086' },
+    icon: { color: '#FF8A3D' },
+    detailBox: { backgroundColor: 'rgba(255, 138, 61, 0.15)' },
+    refreshControl: { color: '#2d150a' },
   },
   darkTheme: {
-    text: { color: '#fff' },
-    input: { backgroundColor: 'rgba(255, 255, 255, 0.2)', color: '#fff' },
-    placeholder: { color: '#E0E0E0' },
-    icon: { color: '#fff' },
-    detailBox: { backgroundColor: 'rgba(255, 255, 255, 0.2)' },
-    refreshControl: { color: '#fff' },
+    text: { color: '#e6f0ff' },
+    input: { backgroundColor: 'rgba(58, 80, 107, 0.35)', color: '#e6f0ff' },
+    placeholder: { color: '#b7c6da' },
+    icon: { color: '#5bc0be' },
+    detailBox: { backgroundColor: 'rgba(27, 43, 77, 0.65)' },
+    refreshControl: { color: '#e6f0ff' },
   },
   // LAYOUT
   gradient: { flex: 1 },

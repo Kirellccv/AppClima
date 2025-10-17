@@ -79,11 +79,11 @@ export default function InfoScreen() {
         <Text style={[styles.sectionTitle, theme.text]}>Apariencia</Text>
         <View style={styles.themeSelector}>
           <TouchableOpacity onPress={() => setScheme('light')} style={[styles.themeButton, !isDarkMode && styles.themeButtonActive]}>
-            <Ionicons name="sunny" size={20} color={!isDarkMode ? '#007AFF' : theme.text.color} />
+            <Ionicons name="sunny" size={20} color={!isDarkMode ? '#FF8A3D' : theme.text.color} />
             <Text style={[styles.themeButtonText, !isDarkMode && styles.themeButtonTextActive]}>Claro</Text>
           </TouchableOpacity>
           <TouchableOpacity onPress={() => setScheme('dark')} style={[styles.themeButton, isDarkMode && styles.themeButtonActive]}>
-            <Ionicons name="moon" size={20} color={isDarkMode ? '#007AFF' : theme.text.color} />
+            <Ionicons name="moon" size={20} color={isDarkMode ? '#5bc0be' : theme.text.color} />
             <Text style={[styles.themeButtonText, isDarkMode && styles.themeButtonTextActive]}>Oscuro</Text>
           </TouchableOpacity>
         </View>
@@ -99,9 +99,9 @@ const styles = StyleSheet.create({
     text: { color: '#000' },
   },
   darkTheme: {
-    container: { backgroundColor: '#121212' },
-    card: { backgroundColor: '#1e1e1e' },
-    text: { color: '#fff' },
+    container: { backgroundColor: '#0b132b' },
+    card: { backgroundColor: '#1c2541' },
+    text: { color: '#e6f0ff' },
   },
   container: { flex: 1 },
   card: {
@@ -121,9 +121,9 @@ const styles = StyleSheet.create({
   tech: { fontSize: 16, fontStyle: "italic" },
   themeSelector: { flexDirection: 'row', justifyContent: 'space-around', marginTop: 10 },
   themeButton: { flexDirection: 'row', alignItems: 'center', paddingVertical: 10, paddingHorizontal: 20, borderRadius: 20, gap: 8 },
-  themeButtonActive: { backgroundColor: '#007AFF30' },
+  themeButtonActive: { backgroundColor: '#FF8A3D33' },
   themeButtonText: { fontSize: 16 },
-  themeButtonTextActive: { color: '#007AFF', fontWeight: 'bold' },
+  themeButtonTextActive: { color: '#FF8A3D', fontWeight: 'bold' },
   favoriteItem: {
     flexDirection: 'row',
     justifyContent: 'space-between',
